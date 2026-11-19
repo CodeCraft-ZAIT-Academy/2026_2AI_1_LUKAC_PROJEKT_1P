@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artmer Gallery</title>
+    <style>
+        body {
+            background-color: black;
+            color: #ffffff;
+            margin: ; /*margin 000000000*/
+            overflow-x: hidden;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            position: relative;
+            z-index: 10;
+            background-color: rgba(0, 0, 0, 0.362);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 4px;
+            color: white;
+            text-decoration: none;
+            transition: 0.6s;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+            z-index: 2;
+        }
+
+        .logo:hover {
+            color: white;
+            text-shadow: 0 0 15px skyblue;
+            transform: scale(1.08);
+            cursor: pointer;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: #ffffff;
+            font-size: 15px;
+            letter-spacing: 1px;
+            padding-bottom: 5px;
+            text-decoration: none;
+            text-shadow: 1px 2px 6px;
+            transition: 1.2s;
+        }
+
+        nav a:hover {
+            color: white;
+            text-shadow: 0 0 12px white;
+        }
+
+        .uvodny-banner {
+            margin-top: -75px;
+            margin-bottom: -36px;
+            width: 100%;
+            height: 500px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .uvodny-banner video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100vw; 
+            height: 100%;
+            object-fit: cover; 
+            z-index: 1;
+        }
+            
+        
+
+        .uvodny-banner h1 {
+            position: relative;
+            z-index: 2;
+            font-size: 90px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin: 0 0 10px 0;
+            text-shadow: 0 0 15px rgb(255, 255, 255);
+            color: rgb(255, 255, 255);
+        }
+
+        .newest-art {
+            text-align: center;
+            font-size: 36px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin: 70px 0 10px 0;
+            color: #ffffff;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
+        }
+
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        .obrazok-karta {
+            width: 300px;
+            border: 1px solid white;
+            padding: 10px;
+            margin: 0;
+            background-color: #111111;
+        }
+
+        .foto-priestor {
+            width: 100%;
+            height: 390px;
+            background-color: #222222;
+            border: 1px solid #666666;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888888;
+        }
+
+        .foto-priestor img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .popis-diela {
+            margin-top: 15px;
+            text-align: left;
+        }
+
+        .popis-diela h3 {
+            font-size: 18px;
+            margin: 0 0 5px 0;
+            color: #ffffff;
+            letter-spacing: 1px;
+        }
+
+        .popis-diela .autor {
+            font-size: 14px;
+            color: #aaaaaa;
+            margin: 0 0 10px 0;
+        }
+
+        .popis-diela .cena {
+            font-size: 16px;
+            color: skyblue;
+            font-weight: bold;
+            text-shadow: 0 0 8px rgba(135, 206, 235, 0.4);
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <a href="projekt.html" class="logo">Artmer Gallery</a>
+        <nav>
+            <a href="projekt.html">Home</a>
+            <a href="About">About</a>
+            <a href="Location">Location</a>
+            <a href="store.html">Store</a>
+        </nav>
+    </header>
+
+    <div class="uvodny-banner">
+        <video autoplay loop muted playsinline>
+            <source src="banner.mp4" type="video/mp4">
+        </video>
+        <h1>Artmer</h1>
+    </div>
+
+    <h2 class="newest-art">Newest Art</h2>
+
+    <div class="galeria">
+        <div class="obrazok-karta">
+            <div class="foto-priestor">
+                <img src="https://www.michalciprich.sk/wp-content/uploads/2025/03/IMG_1507-zmensene.webp" alt="prvyobraz">
+            </div>
+            <div class="popis-diela">
+                <h3>Self Portrait</h3>
+                <p class="autor">Autor: Michal Ciprich</p>
+                <p class="cena">$167.7 mil</p>
+            </div>
+        </div>
+
+        <div class="obrazok-karta">
+            <div class="foto-priestor">
+                <img src="https://happymelon.sk/photos/2/5ec66b568438c.jpg" alt="druhyobraz">
+            </div>
+            <div class="popis-diela">
+                <h3>Untitled</h3>
+                <p class="autor">Autor: Jean-Michel Basquiat</p>
+                <p class="cena">950 €</p>
+            </div>
+        </div>
+
+        <div class="obrazok-karta">
+            <div class="foto-priestor">
+                <img src="https://happymelon.sk/photos/2/5ec66c7ba49a7.jpg" alt="tretiobraz">
+            </div>
+            <div class="popis-diela">
+                <h3>The Scream</h3>
+                <p class="autor">Autor: Edvard Munch</p>
+                <p class="cena">$119.9 mil</p>
+            </div>
+        </div>
+
+        <div class="obrazok-karta">
+            <div class="foto-priestor">
+                <img src="https://happymelon.sk/photos/2/5ec66b57b1106.jpg" alt="stvrtiobraz">
+            </div>
+            <div class="popis-diela">
+                <h3>Le Rêve</h3>
+                <p class="autor">Autor: Pablo Picasso</p>
+                <p class="cena">$155 mil</p>
+            </div>
+        </div>
+
+        <div class="obrazok-karta">
+            <div class="foto-priestor">
+                <img src="https://happymelon.sk/photos/2/5ec66b530c00c.jpg" alt="piatiobraz">
+            </div>
+            <div class="popis-diela">
+                <h3>Salvator Mundi</h3>
+                <p class="autor">Autor: Leonardo da Vinci</p>
+                <p class="cena">$450.3 mil</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

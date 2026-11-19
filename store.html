@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+    <style>
+        body {
+            background-color: black;
+            color: #ffffff;
+            margin: 0;
+            overflow-x: hidden;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            position: relative;
+            z-index: 10;
+            background-color: rgba(0, 0, 0, 0.362);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 4px;
+            color: white;
+            text-decoration: none;
+            transition: 0.6s;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+            z-index: 2;
+        }
+
+        .logo:hover {
+            color: white;
+            text-shadow: 0 0 15px skyblue;
+            transform: scale(1.08);
+            cursor: pointer;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: #ffffff;
+            font-size: 15px;
+            letter-spacing: 1px;
+            padding-bottom: 5px;
+            text-decoration: none;
+            text-shadow: 1px 2px 6px;
+            transition: 1.2s;
+        }
+
+        nav a:hover {
+            color: white;
+            text-shadow: 0 0 12px white;
+        }
+
+        .uvodny-banner {
+            margin-top: -75px;
+            margin-bottom: -36px;
+            width: 100%;
+            height: 500px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .uvodny-banner video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100vw; 
+            height: 100%;
+            object-fit: cover; 
+            z-index: 1;
+        }
+            
+        
+
+        .uvodny-banner h1 {
+            position: relative;
+            z-index: 2;
+            font-size: 90px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin: 0 0 10px 0;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
+        }
+
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        .obrazok-karta {
+            width: 300px;
+            /*tu bol border*/
+            padding: 10px;
+            margin: 0;
+            background-color: #111111;
+        }
+
+        .foto-priestor {
+            width: 100%;
+            height: 390px;
+            background-color: #222222;
+            border: 1px solid #666666;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #636363;
+        }
+
+        .foto-priestor img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .popis-diela {
+            margin-top: 15px;
+            text-align: left;
+        }
+
+        .popis-diela h3 {
+            font-size: 18px;
+            margin: 0 0 5px 0;
+            color: #ffffff;
+            letter-spacing: 1px;
+        }
+
+        .popis-diela .autor {
+            font-size: 14px;
+            color: #aaaaaa;
+            margin: 0 0 10px 0;
+        }
+
+        .popis-diela .cena {
+            font-size: 16px;
+            color: skyblue;
+            font-weight: bold;
+            text-shadow: 0 0 8px rgba(135, 206, 235, 0.4);
+            margin: 0;
+        }
+    </style>
+    </head>
+    <body>
+        <header class="header">
+            <a href="projekt.html" class="logo">Artmer Gallery</a>
+            <nav>
+                <a href="projekt.html">Home</a>
+                <a href="About">About</a>
+                <a href="Location">Location</a>
+                <a href="store.html">Store</a>
+            </nav>
+        </header>
+
+
+        <div class="galeria">
+            <div class="obrazok-karta">
+                <div class="foto-priestor">
+                    <img src="https://happymelon.sk/img/products/thumbs/1791801124-autumn-harvest-glow.jpg" alt="prvyobraz">
+                </div>
+                <div class="popis-diela">
+                    <h3>Autumn Harvest Glow</h3>
+                    <p class="autor">Autor: Brychtova ART</p>
+                    <p class="cena">320.00 €</p>
+                </div>
+            </div>
+    
+            <div class="obrazok-karta">
+                <div class="foto-priestor">
+                    <img src="https://artgallery-passage.com/wp-content/uploads/2024/01/60x50-ruzi-vo-vaze-300-eur.jpg" alt="druhyobraz">
+                </div>
+                <div class="popis-diela">
+                    <h3>Untitled</h3>
+                    <p class="autor">Autor: Igor Navrotskyi</p>
+                    <p class="cena">450.00 €</p>
+                </div>
+            </div>
+    
+            <div class="obrazok-karta">
+                <div class="foto-priestor">
+                    <img src="https://artgallery-passage.com/wp-content/uploads/2026/10/80-%C3%97-60-Mumia.-600x801.jpg" alt="tretiobraz">
+                </div>
+                <div class="popis-diela">
+                    <h3>Múmia</h3>
+                    <p class="autor">Autor: Igor Navrotskyi</p>
+                    <p class="cena">700.00 €</p>
+                </div>
+            </div>
+    
+            <div class="obrazok-karta">
+                <div class="foto-priestor">
+                    <img src="https://artgallery-passage.com/wp-content/uploads/2026/07/Fantazia-85-%C3%97-60-600x851.jpg" alt="stvrtiobraz">
+                </div>
+                <div class="popis-diela">
+                    <h3>Fantázia</h3>
+                    <p class="autor">Autor: Igor Navrotskyi</p>
+                    <p class="cena">900.00 €</p>
+                </div>
+            </div>
+    
+            <div class="obrazok-karta">
+                <div class="foto-priestor">
+                    <img src="https://artgallery-passage.com/wp-content/uploads/2026/08/Bratislava-60%C3%9750-600x718.jpg" alt="piatiobraz">
+                </div>
+                <div class="popis-diela">
+                    <h3>Bratislava</h3>
+                    <p class="autor">Autor: Igor Navrotskyi</p>
+                    <p class="cena">450.00 €</p>
+                </div>
+            </div>
+        </div>
+    
+    
+    
+    </body>
+</html>
