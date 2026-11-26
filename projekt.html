@@ -1,14 +1,18 @@
 <!DOCTYPE html>
-<html lang="sk">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Artmer Gallery</title>
     <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             background-color: black;
             color: #ffffff;
-            margin: ; /*margin 000000000*/
+            margin: 0;
             overflow-x: hidden;
             font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
         }
@@ -81,13 +85,11 @@
             top: 50%;
             left: 50%;
             transform: translate(-50%, -50%);
-            width: 100vw; 
+            width: 100vw;
             height: 100%;
-            object-fit: cover; 
+            object-fit: cover;
             z-index: 1;
         }
-            
-        
 
         .uvodny-banner h1 {
             position: relative;
@@ -96,18 +98,16 @@
             letter-spacing: 4px;
             text-transform: uppercase;
             margin: 0 0 10px 0;
-            text-shadow: 0 0 15px rgb(255, 255, 255);
-            color: rgb(255, 255, 255);
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
         }
 
-        .newest-art {
+        .sekcia-nadpis {
             text-align: center;
             font-size: 36px;
             letter-spacing: 3px;
             text-transform: uppercase;
             margin: 70px 0 10px 0;
             color: #ffffff;
-            text-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
         }
 
         .galeria {
@@ -115,12 +115,12 @@
             flex-wrap: wrap;
             gap: 50px;
             justify-content: center;
-            padding: 40px;
+            padding: 30px 40px 50px 40px;
         }
 
         .obrazok-karta {
             width: 300px;
-            border: 1px solid white;
+            border: 2px solid white;
             padding: 10px;
             margin: 0;
             background-color: #111111;
@@ -168,6 +168,119 @@
             text-shadow: 0 0 8px rgba(135, 206, 235, 0.4);
             margin: 0;
         }
+
+        .about-sekcia {
+            background-color: #0a0a0a;
+            border-top: 1px solid #2a2a2a;
+            margin-top: 80px;
+            padding: 80px 40px 40px 40px;
+        }
+
+        .about-obsah {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .about-hlavicka {
+            text-align: center;
+            max-width: 755px;
+            margin: 0 auto 60px auto;
+        }
+
+        .about-hlavicka h2 {
+            font-size: 38px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            text-shadow: 0 0 12px rgba(255, 255, 255, 0.3);
+        }
+
+        .about-hlavicka p {
+            font-size: 20px;
+            color: #bbbbbb;
+            margin: 0;
+        }
+
+        .about-statistiky {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 60px;
+            padding: 30px 0;
+            border-top: 1px solid #222222;
+            border-bottom: 1px solid #222222;
+        }
+
+        .stat-box {
+            text-align: center;
+            min-width: 160px;
+        }
+
+        .stat-box .cislo {
+            display: block;
+            font-size: 34px;
+            font-weight: bold;
+            color: skyblue;
+            letter-spacing: 2px;
+            margin-bottom: 6px;
+        }
+
+        .stat-box .popis {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #888888;
+        }
+
+        .about-stlpce {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .about-stlpec {
+            flex: 1;
+            min-width: 260px;
+            background-color: #111111;
+            border: 1px solid #2a2a2a;
+            padding: 25px;
+        }
+
+        .about-stlpec h3 {
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #ffffff;
+            margin: 0 0 18px 0;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #2a2a2a;
+        }
+
+        
+        .about-stlpec a {
+            display: block;
+            font-size: 14px;
+            line-height: 1.9;
+            color: #bbbbbb;
+            margin: 0;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .about-stlpec a:hover {
+            color: skyblue;
+        }
+
+        .about-spodok {
+            text-align: center;
+            padding-top: 25px;
+            border-top: 1px solid #1f1f1f;
+            font-size: 13px;
+            color: #666666;
+            letter-spacing: 1px;
+        }
     </style>
 </head>
 <body>
@@ -176,8 +289,8 @@
         <a href="projekt.html" class="logo">Artmer Gallery</a>
         <nav>
             <a href="projekt.html">Home</a>
-            <a href="About">About</a>
-            <a href="Location">Location</a>
+            <a href="#about">About</a>
+            <a href="#about">Location</a>
             <a href="store.html">Store</a>
         </nav>
     </header>
@@ -189,64 +302,126 @@
         <h1>Artmer</h1>
     </div>
 
-    <h2 class="newest-art">Newest Art</h2>
+    <h2 class="sekcia-nadpis">Newest Art</h2>
 
     <div class="galeria">
         <div class="obrazok-karta">
             <div class="foto-priestor">
-                <img src="https://www.michalciprich.sk/wp-content/uploads/2025/03/IMG_1507-zmensene.webp" alt="prvyobraz">
+                <img src="https://www.michalciprich.sk/wp-content/uploads/2025/03/IMG_1507-zmensene.webp" alt="Self Portrait">
             </div>
             <div class="popis-diela">
                 <h3>Self Portrait</h3>
-                <p class="autor">Autor: Michal Ciprich</p>
+                <p class="autor">Artist: Michal Ciprich</p>
                 <p class="cena">$167.7 mil</p>
             </div>
         </div>
 
         <div class="obrazok-karta">
             <div class="foto-priestor">
-                <img src="https://happymelon.sk/photos/2/5ec66b568438c.jpg" alt="druhyobraz">
+                <img src="https://happymelon.sk/photos/2/5ec66b568438c.jpg" alt="Untitled">
             </div>
             <div class="popis-diela">
                 <h3>Untitled</h3>
-                <p class="autor">Autor: Jean-Michel Basquiat</p>
+                <p class="autor">Artist: Jean-Michel Basquiat</p>
                 <p class="cena">950 €</p>
             </div>
         </div>
 
         <div class="obrazok-karta">
             <div class="foto-priestor">
-                <img src="https://happymelon.sk/photos/2/5ec66c7ba49a7.jpg" alt="tretiobraz">
+                <img src="https://happymelon.sk/photos/2/5ec66c7ba49a7.jpg" alt="The Scream">
             </div>
             <div class="popis-diela">
                 <h3>The Scream</h3>
-                <p class="autor">Autor: Edvard Munch</p>
+                <p class="autor">Artist: Edvard Munch</p>
                 <p class="cena">$119.9 mil</p>
             </div>
         </div>
 
         <div class="obrazok-karta">
             <div class="foto-priestor">
-                <img src="https://happymelon.sk/photos/2/5ec66b57b1106.jpg" alt="stvrtiobraz">
+                <img src="https://happymelon.sk/photos/2/5ec66b57b1106.jpg" alt="Le Rêve">
             </div>
             <div class="popis-diela">
                 <h3>Le Rêve</h3>
-                <p class="autor">Autor: Pablo Picasso</p>
+                <p class="autor">Artist: Pablo Picasso</p>
                 <p class="cena">$155 mil</p>
             </div>
         </div>
 
         <div class="obrazok-karta">
             <div class="foto-priestor">
-                <img src="https://happymelon.sk/photos/2/5ec66b530c00c.jpg" alt="piatiobraz">
+                <img src="https://happymelon.sk/photos/2/5ec66b530c00c.jpg" alt="Salvator Mundi">
             </div>
             <div class="popis-diela">
                 <h3>Salvator Mundi</h3>
-                <p class="autor">Autor: Leonardo da Vinci</p>
+                <p class="autor">Artist: Leonardo da Vinci</p>
                 <p class="cena">$450.3 mil</p>
             </div>
         </div>
     </div>
+
+    <section id="about" class="about-sekcia">
+        <div class="about-obsah">
+            <div class="about-hlavicka">
+                <h2>About Artmer Gallery</h2>
+                <p>
+                    Art That Makes a Statement.
+                </p>
+            </div>
+
+            <div class="about-statistiky">
+                <div class="stat-box">
+                    <span class="cislo">?</span>
+                    <span class="popis">Art Count</span>
+                </div>
+                <div class="stat-box">
+                    <span class="cislo">?</span>
+                    <span class="popis">Global Artists</span>
+                </div>
+                <div class="stat-box">
+                    <span class="cislo">2026</span>
+                    <span class="popis">Established</span>
+                </div>
+                <div class="stat-box">
+                    <span class="cislo">99.99%</span>
+                    <span class="popis">Certificate of Authenticity</span>
+                </div>
+            </div>
+
+            <div class="about-stlpce">
+                <div class="about-stlpec">
+                    <h3>Contact & Bookings</h3>
+                    <a href="mailto:info@artmergallery.com">Email: info@artmergallery.com</a>
+                    <a href="mailto:sales@artmergallery.com">Have an offer?: sales@artmergallery.com</a>
+                    <a href="tel:+421949676767">Phone: +421 949 676 767</a>
+                    <p>Address: Stara Bystrica Lany 67 023 04</p>
+                </div>
+
+                <div class="about-stlpec">
+                    <h3>Opening Hours</h3>
+                    <p>Monday: Closed</p>
+                    <p>Tuesday: 11:00 - 19:00</p>
+                    <p>Wednesday: 11:00 - 19:00</p>
+                    <p>Thursday: 11:00 - 19:00</p>
+                    <p>Friday: 11:00 - 19:00</p>
+                    <p>Saturday: 12:00 - 20:00</p>
+                    <p>Sunday: 13:00 - 18:00</p>
+                </div>
+
+                <div class="about-stlpec">
+                    <h3>Services & Socials</h3>
+                    <p>• Private auctions & fine art valuation</p>
+                    <p>• Insured Slovak art shipping</p>
+                    <a href="#">Instagram: @artmer.gallery</a>
+                </div>
+            </div>
+
+            <div class="about-spodok">
+                © 2026 Artmer Gallery. Elevate Your Space Through Art.
+            </div>
+        </div>
+    </section>
 
 </body>
 </html>
