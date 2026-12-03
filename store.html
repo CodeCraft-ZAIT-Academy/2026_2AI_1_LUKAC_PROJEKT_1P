@@ -3,10 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-
+    <title>Store – Artmer Gallery</title>
     <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             background-color: black;
             color: #ffffff;
@@ -23,6 +25,7 @@
             position: relative;
             z-index: 10;
             background-color: rgba(0, 0, 0, 0.362);
+            border-bottom: 1px solid #222222;
         }
 
         .logo {
@@ -65,40 +68,22 @@
             text-shadow: 0 0 12px white;
         }
 
-        .uvodny-banner {
-            margin-top: -75px;
-            margin-bottom: -36px;
-            width: 100%;
-            height: 500px;
-            position: relative;
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+        .sekcia-nadpis {
             text-align: center;
-        }
-
-        .uvodny-banner video {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            width: 100vw; 
-            height: 100%;
-            object-fit: cover; 
-            z-index: 1;
-        }
-            
-        
-
-        .uvodny-banner h1 {
-            position: relative;
-            z-index: 2;
-            font-size: 90px;
+            font-size: 42px;
             letter-spacing: 4px;
             text-transform: uppercase;
-            margin: 0 0 10px 0;
-            text-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
+            margin: 70px 0 15px 0;
+            color: #ffffff;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+        }
+
+        .podnadpis {
+            text-align: center;
+            font-size: 15px;
+            color: #aaaaaa;
+            letter-spacing: 1px;
+            margin: 0 0 40px 0;
         }
 
         .galeria {
@@ -106,14 +91,21 @@
             flex-wrap: wrap;
             gap: 50px;
             justify-content: center;
-            padding: 40px;
+            padding: 20px 40px 80px 40px;
         }
 
         .obrazok-karta {
             width: 300px;
+            border: 2px solid white;
             padding: 10px;
             margin: 0;
             background-color: #111111;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .obrazok-karta:hover {
+            transform: translateY(-6px);
+            border-color: skyblue;
         }
 
         .foto-priestor {
@@ -124,7 +116,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            color: #636363;
+            color: #888888;
         }
 
         .foto-priestor img {
@@ -158,78 +150,92 @@
             text-shadow: 0 0 8px rgba(135, 206, 235, 0.4);
             margin: 0;
         }
+
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            border-top: 1px solid #1f1f1f;
+            font-size: 13px;
+            color: #666666;
+            letter-spacing: 1px;
+        }
     </style>
-    </head>
-    <body>
-        <header class="header">
-            <a href="projekt.html" class="logo">Artmer Gallery</a>
-            <nav>
-                <a href="projekt.html">Home</a>
-                <a href="About">About</a>
-                <a href="Location">Location</a>
-                <a href="store.html">Store</a>
-            </nav>
-        </header>
+</head>
+<body>
 
+    <header class="header">
+        <a href="projekt.html" class="logo">Artmer Gallery</a>
+        <nav>
+            <a href="projekt.html">Home</a>
+            <a href="projekt.html#about">About</a>
+            <a href="projekt.html#about">Location</a>
+            <a href="store.html">Store</a>
+        </nav>
+    </header>
 
-        <div class="galeria">
-            <div class="obrazok-karta">
-                <div class="foto-priestor">
-                    <img src="https://happymelon.sk/img/products/thumbs/1791801124-autumn-harvest-glow.jpg" alt="prvyobraz">
-                </div>
-                <div class="popis-diela">
-                    <h3>Autumn Harvest Glow</h3>
-                    <p class="autor">Autor: Brychtova ART</p>
-                    <p class="cena">320.00 €</p>
-                </div>
+    <h1 class="sekcia-nadpis">Store</h1>
+    <p class="podnadpis">Available Artworks & Certified Prints</p>
+
+    <div class="galeria">
+        <div class="obrazok-karta">
+            <div class="foto-priestor">
+                <img src="https://www.michalciprich.sk/wp-content/uploads/2025/03/IMG_1507-zmensene.webp" alt="Self Portrait">
             </div>
-    
-            <div class="obrazok-karta">
-                <div class="foto-priestor">
-                    <img src="https://artgallery-passage.com/wp-content/uploads/2024/01/60x50-ruzi-vo-vaze-300-eur.jpg" alt="druhyobraz">
-                </div>
-                <div class="popis-diela">
-                    <h3>Untitled</h3>
-                    <p class="autor">Autor: Igor Navrotskyi</p>
-                    <p class="cena">450.00 €</p>
-                </div>
-            </div>
-    
-            <div class="obrazok-karta">
-                <div class="foto-priestor">
-                    <img src="https://artgallery-passage.com/wp-content/uploads/2026/10/80-%C3%97-60-Mumia.-600x801.jpg" alt="tretiobraz">
-                </div>
-                <div class="popis-diela">
-                    <h3>Múmia</h3>
-                    <p class="autor">Autor: Igor Navrotskyi</p>
-                    <p class="cena">700.00 €</p>
-                </div>
-            </div>
-    
-            <div class="obrazok-karta">
-                <div class="foto-priestor">
-                    <img src="https://artgallery-passage.com/wp-content/uploads/2026/07/Fantazia-85-%C3%97-60-600x851.jpg" alt="stvrtiobraz">
-                </div>
-                <div class="popis-diela">
-                    <h3>Fantázia</h3>
-                    <p class="autor">Autor: Igor Navrotskyi</p>
-                    <p class="cena">900.00 €</p>
-                </div>
-            </div>
-    
-            <div class="obrazok-karta">
-                <div class="foto-priestor">
-                    <img src="https://artgallery-passage.com/wp-content/uploads/2026/08/Bratislava-60%C3%9750-600x718.jpg" alt="piatiobraz">
-                </div>
-                <div class="popis-diela">
-                    <h3>Bratislava</h3>
-                    <p class="autor">Autor: Igor Navrotskyi</p>
-                    <p class="cena">450.00 €</p>
-                </div>
+            <div class="popis-diela">
+                <h3>Self Portrait</h3>
+                <p class="autor">Artist: Michal Ciprich</p>
+                <p class="cena">$167.7 mil</p>
             </div>
         </div>
-    
-    
-    
-    </body>
+
+        <div class="obrazok-karta">
+            <div class="foto-priestor">
+                <img src="https://happymelon.sk/photos/2/5ec66b568438c.jpg" alt="Untitled">
+            </div>
+            <div class="popis-diela">
+                <h3>Untitled</h3>
+                <p class="autor">Artist: Jean-Michel Basquiat</p>
+                <p class="cena">950 €</p>
+            </div>
+        </div>
+
+        <div class="obrazok-karta">
+            <div class="foto-priestor">
+                <img src="https://happymelon.sk/photos/2/5ec66c7ba49a7.jpg" alt="The Scream">
+            </div>
+            <div class="popis-diela">
+                <h3>The Scream</h3>
+                <p class="autor">Artist: Edvard Munch</p>
+                <p class="cena">$119.9 mil</p>
+            </div>
+        </div>
+
+        <div class="obrazok-karta">
+            <div class="foto-priestor">
+                <img src="https://happymelon.sk/photos/2/5ec66b57b1106.jpg" alt="Le Rêve">
+            </div>
+            <div class="popis-diela">
+                <h3>Le Rêve</h3>
+                <p class="autor">Artist: Pablo Picasso</p>
+                <p class="cena">$155 mil</p>
+            </div>
+        </div>
+
+        <div class="obrazok-karta">
+            <div class="foto-priestor">
+                <img src="https://happymelon.sk/photos/2/5ec66b530c00c.jpg" alt="Salvator Mundi">
+            </div>
+            <div class="popis-diela">
+                <h3>Salvator Mundi</h3>
+                <p class="autor">Artist: Leonardo da Vinci</p>
+                <p class="cena">$450.3 mil</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        © 2026 Artmer Gallery. Elevate Your Space Through Art.
+    </footer>
+
+</body>
 </html>

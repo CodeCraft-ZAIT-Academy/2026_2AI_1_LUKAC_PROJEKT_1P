@@ -50,6 +50,7 @@
         nav {
             display: flex;
             gap: 30px;
+            align-items: center;
         }
 
         nav a {
@@ -59,12 +60,13 @@
             padding-bottom: 5px;
             text-decoration: none;
             text-shadow: 1px 2px 6px;
-            transition: 1.2s;
+            transition: 0.3s ease;
         }
 
         nav a:hover {
             color: white;
-            text-shadow: 0 0 12px white;
+            text-shadow: 0 0 12px skyblue;
+            transform: scale(1.12);
         }
 
         .uvodny-banner {
@@ -99,74 +101,6 @@
             text-transform: uppercase;
             margin: 0 0 10px 0;
             text-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
-        }
-
-        .sekcia-nadpis {
-            text-align: center;
-            font-size: 36px;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            margin: 70px 0 10px 0;
-            color: #ffffff;
-        }
-
-        .galeria {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 50px;
-            justify-content: center;
-            padding: 30px 40px 50px 40px;
-        }
-
-        .obrazok-karta {
-            width: 300px;
-            border: 2px solid white;
-            padding: 10px;
-            margin: 0;
-            background-color: #111111;
-        }
-
-        .foto-priestor {
-            width: 100%;
-            height: 390px;
-            background-color: #222222;
-            border: 1px solid #666666;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #888888;
-        }
-
-        .foto-priestor img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .popis-diela {
-            margin-top: 15px;
-            text-align: left;
-        }
-
-        .popis-diela h3 {
-            font-size: 18px;
-            margin: 0 0 5px 0;
-            color: #ffffff;
-            letter-spacing: 1px;
-        }
-
-        .popis-diela .autor {
-            font-size: 14px;
-            color: #aaaaaa;
-            margin: 0 0 10px 0;
-        }
-
-        .popis-diela .cena {
-            font-size: 16px;
-            color: skyblue;
-            font-weight: bold;
-            text-shadow: 0 0 8px rgba(135, 206, 235, 0.4);
-            margin: 0;
         }
 
         .about-sekcia {
@@ -258,7 +192,7 @@
             border-bottom: 1px solid #2a2a2a;
         }
 
-        
+        .about-stlpec p,
         .about-stlpec a {
             display: block;
             font-size: 14px;
@@ -300,65 +234,6 @@
             <source src="banner.mp4" type="video/mp4">
         </video>
         <h1>Artmer</h1>
-    </div>
-
-    <h2 class="sekcia-nadpis">Newest Art</h2>
-
-    <div class="galeria">
-        <div class="obrazok-karta">
-            <div class="foto-priestor">
-                <img src="https://www.michalciprich.sk/wp-content/uploads/2025/03/IMG_1507-zmensene.webp" alt="Self Portrait">
-            </div>
-            <div class="popis-diela">
-                <h3>Self Portrait</h3>
-                <p class="autor">Artist: Michal Ciprich</p>
-                <p class="cena">$167.7 mil</p>
-            </div>
-        </div>
-
-        <div class="obrazok-karta">
-            <div class="foto-priestor">
-                <img src="https://happymelon.sk/photos/2/5ec66b568438c.jpg" alt="Untitled">
-            </div>
-            <div class="popis-diela">
-                <h3>Untitled</h3>
-                <p class="autor">Artist: Jean-Michel Basquiat</p>
-                <p class="cena">950 €</p>
-            </div>
-        </div>
-
-        <div class="obrazok-karta">
-            <div class="foto-priestor">
-                <img src="https://happymelon.sk/photos/2/5ec66c7ba49a7.jpg" alt="The Scream">
-            </div>
-            <div class="popis-diela">
-                <h3>The Scream</h3>
-                <p class="autor">Artist: Edvard Munch</p>
-                <p class="cena">$119.9 mil</p>
-            </div>
-        </div>
-
-        <div class="obrazok-karta">
-            <div class="foto-priestor">
-                <img src="https://happymelon.sk/photos/2/5ec66b57b1106.jpg" alt="Le Rêve">
-            </div>
-            <div class="popis-diela">
-                <h3>Le Rêve</h3>
-                <p class="autor">Artist: Pablo Picasso</p>
-                <p class="cena">$155 mil</p>
-            </div>
-        </div>
-
-        <div class="obrazok-karta">
-            <div class="foto-priestor">
-                <img src="https://happymelon.sk/photos/2/5ec66b530c00c.jpg" alt="Salvator Mundi">
-            </div>
-            <div class="popis-diela">
-                <h3>Salvator Mundi</h3>
-                <p class="autor">Artist: Leonardo da Vinci</p>
-                <p class="cena">$450.3 mil</p>
-            </div>
-        </div>
     </div>
 
     <section id="about" class="about-sekcia">
